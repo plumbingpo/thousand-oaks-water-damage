@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thousandoaksrestoration.com/sitemap.xml
